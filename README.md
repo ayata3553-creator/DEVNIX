@@ -2,6 +2,14 @@
 
 **Android Studio on your phone.** DEVNIX is an Android IDE that runs fully on your phone and builds real APKs on-device — no PC needed.
 
+## Screenshots
+<p align="center">
+  <img src="assets/screenshots/9056_17_wgsq.jpg" width="220" alt="DEVNIX Home" />
+  <img src="assets/screenshots/9059_14_4iso.jpg" width="220" alt="DEVNIX Workspace editor" />
+  <img src="assets/screenshots/9063_10_0l8z.jpg" width="220" alt="DEVNIX Build successful" />
+  <img src="assets/screenshots/9065_8_87hl.jpg" width="220" alt="DEVNIX Tools" />
+</p>
+
 ## What it builds
 - Native Kotlin/Java Android apps
 - HTML/CSS/JS web apps
